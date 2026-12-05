@@ -2,7 +2,7 @@
 
 Final-year Robotics Engineering student at **Universidad Carlos III de Madrid** (GPA 8.06/10), with a Minor in Biomedical Engineering and a one-year exchange at **Northeastern University** (Boston), taking Master of Science in Robotics courses.
 
-I work with industrial robots (ABB, FANUC), ROS 2 and control systems. Currently looking for an internship in robotics, automation or control engineering.
+I have worked with industrial robots (ABB, FANUC), ROS 2 and control systems. Currently looking for an internship in robotics, automation or control engineering.
 
 ### Projects
 - **Multi-robot industrial cell** – ABB RobotStudio, RAPID. Two ABB IRB 1008 robots and three conveyors with coordinated motion for block assembly and painting.
