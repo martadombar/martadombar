@@ -7,7 +7,7 @@ I have worked with industrial robots (ABB, FANUC), ROS 2 and control systems. Cu
 ### Projects
 - **Multi-robot industrial cell** – ABB RobotStudio, RAPID. Two ABB IRB 1008 robots and three conveyors with coordinated motion for block assembly and painting.
 - **Custom gripper & FANUC cell** – Fusion 360, OCTOPUZ. Gripper design, TCP trajectory programming and collision-free motion validation.
-- **GNSS acquisition & navigation** – ROS 2, Python. ROS 2 nodes to evaluate positioning accuracy, trajectory distortion and signal quality.
+- **[GPS placement study](https://github.com/martadombar/gps-placement-study-ros2)** – ROS 2, Python. Custom GPS driver and analysis of 18 recordings across 9 carrying positions; mean stationary error from 0.23 m to 2.84 m.
 
 ### Skills
 **Programming:** Python, C, C++, RAPID, MATLAB
