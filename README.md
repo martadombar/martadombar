@@ -7,7 +7,7 @@ I have worked with industrial robots (ABB, FANUC), ROS 2 and control systems. Cu
 ### Projects
 - **[GPS placement study](https://github.com/martadombar/gps-placement-study-ros2)** – ROS 2, Python. Custom GPS driver and analysis of 18 recordings across 9 carrying positions; mean stationary error from 0.23 m to 2.84 m.
 - **[Box Creator – multi-robot cell](https://github.com/esantano1/Box-creator-robotstudio)** – ABB RobotStudio, RAPID. Team project with Erika Santano: two ABB IRB 1600 robots, conveyors and custom vacuum/glue tools driven by I/O signals and Smart Components.
-- **Custom gripper & FANUC cell** – Fusion 360, OCTOPUZ. Gripper design, TCP trajectory programming and collision-free motion validation.
+- **[Robotic drawing EOAT – FANUC CR-7iA/L](https://github.com/martadombar/fanuc-sharpie-eoat-octopuz)** – OCTOPUZ, Fusion 360. Team project: led the robot programming, integrating CAM toolpaths (G-code), defining the TCP and validating a collision-free drawing cycle.
 
 ### Skills
 - **Programming:** Python, C, C++, RAPID, MATLAB
