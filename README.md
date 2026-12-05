@@ -1,16 +1,20 @@
-## Hi there 👋
+# Marta Domínguez Bartolomé
 
-<!--
-**martadombar/martadombar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Robotics Engineering student at **Universidad Carlos III de Madrid** (GPA 8.06/10), with a Minor in Biomedical Engineering and a one-year exchange at **Northeastern University** (Boston), taking Master of Science in Robotics courses.
 
-Here are some ideas to get you started:
+I work with industrial robots (ABB, FANUC), ROS 2 and control systems. Currently looking for an internship in robotics, automation or control engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Multi-robot industrial cell** – ABB RobotStudio, RAPID. Two ABB IRB 1008 robots and three conveyors with coordinated motion for block assembly and painting.
+- **Custom gripper & FANUC cell** – Fusion 360, OCTOPUZ. Gripper design, TCP trajectory programming and collision-free motion validation.
+- **GNSS acquisition & navigation** – ROS 2, Python. ROS 2 nodes to evaluate positioning accuracy, trajectory distortion and signal quality.
+
+### Skills
+**Programming:** Python, C, C++, RAPID, MATLAB
+**Robotics:** ROS / ROS 2, ABB RobotStudio, FANUC, OCTOPUZ
+**Control:** PID, Simulink, system modeling
+**CAD:** SolidWorks, Solid Edge, Fusion 360
+**Tools:** Linux, Git
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/marta-dominguez-bartolome-9120a7214) · dombarmar@gmail.com
